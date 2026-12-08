@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "lemonvox" do
-  version "0.8.0"
-  sha256 "62f127bcf770cf3c0137c29746b6f6d55022f591fdefd2667420a0c5d50e8e33"
+  version "0.8.1"
+  sha256 "d78255e65f120ff37b36b1ed73c7de8b62d84f37628a4fbf90d6afa7ffd83a05"
 
   url "https://github.com/itomek/lemonvox/releases/download/v#{version}/LemonVox-#{version}-arm64.zip"
   name "LemonVox"
